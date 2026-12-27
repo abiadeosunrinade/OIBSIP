@@ -1,4 +1,4 @@
-# Oasis Infobyte Data Science Internship (OIB-SIP)
+# Oasis Infobyte Data Science Internship (OIBSIP)
 
 **Author:** Abiade K. Osunrinade
 
