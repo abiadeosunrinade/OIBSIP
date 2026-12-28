@@ -1,6 +1,6 @@
 # OIBSIP - Data Analytics Internship
 
-**Name:** Abiade Osunnade  
+**Name:** Osunrinade Abiade Kehinde
 **Internship:** Oasis Infobyte (OIBSIP) - Data Analytics, Level 1
 
 ## Tasks Completed
